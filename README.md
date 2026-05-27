@@ -36,7 +36,7 @@ It’s also nice to be able to zoom in on scanned pages that are of very high qu
 You can see the difference when it's turned on or off.
 |Zoom off|Zoom On|
 |-|-|
-|<img src="./zoom_off.png" width="40%">|<img src="./zoom_on.png" width="40%">
+|<img src="./zoom_off.png">|<img src="./zoom_on.png">
 
 ## Installation
 1. Install a userscript manager:
