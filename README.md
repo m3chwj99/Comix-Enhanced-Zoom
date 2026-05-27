@@ -1,4 +1,4 @@
-# Comix-Enhanced-Zoom
+# Comix Enhanced Zoom
 
 <div align="center">
 
