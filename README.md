@@ -1,4 +1,17 @@
 # Comix-Enhanced-Zoom
+
+<div align="center">
+
+[![GitHub Release](https://img.shields.io/github/v/release/m3chwj99/Comix-Enhanced-Zoom)](https://github.com/m3chwj99/Comix-Enhanced-Zoom/releases)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-Comix.to-orange)](https://comix.to)
+[![Tampermonkey](https://img.shields.io/badge/Tampermonkey-compatible-brightgreen)](https://www.tampermonkey.net/)
+[![Violentmonkey](https://img.shields.io/badge/Violentmonkey-compatible-brightgreen)](https://violentmonkey.github.io/)
+[![Greasy Fork](https://img.shields.io/greasyfork/v/580042)](https://greasyfork.org/fr/scripts/580042-comix-enhanced-zoom)
+[![Installs](https://img.shields.io/greasyfork/dt/580042)](https://greasyfork.org/fr/scripts/580042-comix-enhanced-zoom)
+
+</div>
+
 Enable true browser zoom support on Comix.to manga pages.
 
 This userscript removes restrictive image sizing and enables scrolling inside the reader, allowing you to use native ``CTRL + Mouse`` Wheel zooming naturally.
